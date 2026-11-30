@@ -7,6 +7,13 @@ selection menus, live status, agents, responses, and trace events.
 
 ![Agent](/docs/header.png)
 
+## Presentation
+
+This talk was presented as part of the [Azure Summit 2026](https://events.m365-summits.de/AzureSummit2425November2026).
+You can find the presentation slides here:
+
+[Mehr als nur ein Prompt (PDF)](docs/AzureSummit2026-MehrAlsNurEinPrompt.pdf)
+
 ## Run
 
 Install **.NET SDK 11.0.100** or a later patch in the feature band selected by
